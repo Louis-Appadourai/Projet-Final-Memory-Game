@@ -1,0 +1,64 @@
+body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url("./img/wallpaper.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+}
+h1 {
+    color: white;
+    border: 6px solid white;
+    border-radius: 15px;
+    padding: 10px;
+}
+.container {
+    display: flex;
+    flex-direction: column;
+    border: 50px solid white;
+    border-radius: 15px;
+}
+#game {
+    display: grid;
+    grid-template-columns: repeat(4, 200px);
+    grid-gap: 10px;
+}
+.card {
+    width: 200px;
+    height: 200px;
+    background-color: #e2b00C;
+    border: 1px solid #e2b00c;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    user-select: none;
+    position: relative;
+}
+.card img {
+    display: none;
+    width: 100%;
+    height: 100%;
+    object-fit: cover; 
+}
+.card.flipped img {
+    display: block;
+}
+#validateButton {
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    border: none;
+    background-color: #32bf0f;
+    color: white;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+    height: 120px;
+    margin-top: 10px;
+}
+#validateButton:hover {
+    background-color: #1f770a;
+}
